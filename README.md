@@ -1,2 +1,19 @@
-# ThermalScanning
-This is an Android application that was developed while I was an intern at Tata Power Delhi Distribution Limited. It is used for Condition Based Maintenance of transformers which supply electricity. This application automates the process of report generation and provides an easy to use iterface for entering data. Thermo Scanning has helped save over 2000 man-hours that were spent in the process and has been in active use at TPDDL.
+# Thermal Scanning
+
+An Android app built during my internship at **Tata Power Delhi Distribution Limited (TPDDL)** for condition-based maintenance of electricity transformers.
+
+## Overview
+
+Field engineers scan transformers for thermal anomalies; the app provides an easy data-entry interface and automates report generation that was previously done by hand. It saved an estimated **2,000+ man-hours** and went into active use at TPDDL.
+
+## Tech stack
+
+Android (Java), Gradle.
+
+## About
+
+Internship project, kept as a record of the work.
+
+---
+
+Built by [Anubhav Jindal](https://anubhavjindal.com). More projects at [anubhavjindal.com](https://anubhavjindal.com).
